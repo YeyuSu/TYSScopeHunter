@@ -30,9 +30,9 @@ echo "======================================"
 # module load gcc/9.3.0
 
 # 激活conda环境
-# source activate bindcraft_filter
+# source activate tysscopehunter
 # 或
-# conda activate bindcraft_filter
+# conda activate tysscopehunter
 
 # ============================================================================
 # 路径配置（修改这些路径）
