@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Analyze and visualize BindCraft filter results
+Analyze and visualize TYSScopeHunter filter results
 """
 
 import sys
@@ -24,7 +24,7 @@ def load_results(csv_file: str) -> pd.DataFrame:
 def print_summary(df: pd.DataFrame):
     """Print summary statistics"""
     print("\n" + "="*70)
-    print("BindCraft Filter Results Summary")
+    print("TYSScopeHunter Results Summary")
     print("="*70)
     
     total = len(df)
@@ -140,7 +140,7 @@ def export_passed_list(df: pd.DataFrame, output_file: str):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Analyze BindCraft filter results')
+    parser = argparse.ArgumentParser(description='Analyze TYSScopeHunter filter results')
     parser.add_argument('results_csv', type=str,
                        help='Path to results CSV file')
     parser.add_argument('--top', '-t', type=int, default=20,

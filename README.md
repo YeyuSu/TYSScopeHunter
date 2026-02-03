@@ -1,9 +1,9 @@
-# BindCraft Filter
+# TYSScopeHunter
 
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-从BindCraft提取的独立过滤系统，用于评估已生成的蛋白质结合子（binder）设计。特别针对包含非标准氨基酸TYS（磺基酪氨酸）或UNK残基的binder设计进行优化。
+专业的蛋白质结合子（binder）筛选系统，专门用于评估包含非标准氨基酸TYS（磺基酪氨酸）或UNK残基的binder设计。从BindCraft提取并优化的独立过滤工具，帮助您快速发现高质量的binder候选。
 
 ## ✨ 主要特性
 
@@ -285,6 +285,6 @@ A:
 
 ## 🙏 致谢
 
-- [BindCraft](https://github.com/martinpacesa/BindCraft) - 原始BindCraft项目
+- [BindCraft](https://github.com/martinpacesa/BindCraft) - 原始BindCraft项目（本项目基于此开发）
 - [PyRosetta](https://www.pyrosetta.org) - 蛋白质结构分析工具
 - [AlphaFold3](https://alphafoldserver.com) - 蛋白质结构预测

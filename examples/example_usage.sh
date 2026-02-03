@@ -1,5 +1,5 @@
 #!/bin/bash
-# Example usage scripts for BindCraft Filter
+# Example usage scripts for TYSScopeHunter
 
 # Example 1: Skeleton filter (fast screening)
 echo "Example 1: Skeleton filter for UNK residues"

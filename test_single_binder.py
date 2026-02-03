@@ -107,7 +107,7 @@ def test_single_binder(binder_folder: str, filters_path: str = None):
 if __name__ == '__main__':
     import argparse
     
-    parser = argparse.ArgumentParser(description='Test BindCraft filter on a single binder')
+    parser = argparse.ArgumentParser(description='Test TYSScopeHunter filter on a single binder')
     parser.add_argument('binder_folder', type=str,
                        help='Path to binder folder')
     parser.add_argument('--filters', '-f', type=str, default=None,

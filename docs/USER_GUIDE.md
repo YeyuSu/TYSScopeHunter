@@ -1,4 +1,4 @@
-# BindCraft Filter - 完整使用指南
+# TYSScopeHunter - 完整使用指南
 
 ## 一、脚本概述
 
@@ -392,5 +392,5 @@ python bindcraft_filter.py \
 ---
 
 **最后更新**: 2025年1月  
-**版本**: BindCraft Filter v1.1
+**版本**: TYSScopeHunter v1.1
 

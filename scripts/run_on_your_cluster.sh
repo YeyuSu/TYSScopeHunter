@@ -12,7 +12,7 @@ export BINDCRAFT_DIR="/appsnew/home/liutao/liutao_syy/lustre1/BindCraft"
 export DSSP_PATH="${BINDCRAFT_DIR}/functions/dssp"
 export DALPHABALL_PATH="${BINDCRAFT_DIR}/functions/DAlphaBall.gcc"
 
-# BindCraft Filter脚本目录（修改为您上传脚本的位置）
+# TYSScopeHunter脚本目录（修改为您上传脚本的位置）
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 
 # 输出文件
@@ -26,7 +26,7 @@ FILTER_JSON="${SCRIPT_DIR}/default_filters.json"
 # ============================================================================
 
 echo "======================================"
-echo "BindCraft Filter - 集群运行"
+echo "TYSScopeHunter - 集群运行"
 echo "======================================"
 echo "BindCraft目录: ${BINDCRAFT_DIR}"
 echo "脚本目录: ${SCRIPT_DIR}"

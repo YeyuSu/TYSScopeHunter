@@ -1,7 +1,7 @@
 #!/bin/bash
-#SBATCH --job-name=bindcraft_filter
-#SBATCH --output=bindcraft_filter_%j.out
-#SBATCH --error=bindcraft_filter_%j.err
+#SBATCH --job-name=tysscopehunter
+#SBATCH --output=tysscopehunter_%j.out
+#SBATCH --error=tysscopehunter_%j.err
 #SBATCH --time=48:00:00
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
@@ -10,7 +10,7 @@
 #SBATCH --partition=cpu
 
 # ============================================================================
-# SLURM作业脚本 - BindCraft Filter
+# SLURM作业脚本 - TYSScopeHunter
 # ============================================================================
 
 echo "======================================"
@@ -38,8 +38,8 @@ echo "======================================"
 # 路径配置（修改这些路径）
 # ============================================================================
 
-# BindCraft Filter脚本目录
-SCRIPT_DIR="/path/to/BindCraft_filter"
+# TYSScopeHunter脚本目录
+SCRIPT_DIR="/path/to/TYSScopeHunter"
 
 # Binder数据目录
 BINDER_DIR="/path/to/binder/data"
@@ -165,7 +165,7 @@ else
     echo "======================================"
     echo "错误: 处理失败！退出码: ${EXIT_CODE}"
     echo "======================================"
-    echo "请检查错误日志: bindcraft_filter_${SLURM_JOB_ID}.err"
+    echo "请检查错误日志: tysscopehunter_${SLURM_JOB_ID}.err"
     exit ${EXIT_CODE}
 fi
 

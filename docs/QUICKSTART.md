@@ -1,4 +1,4 @@
-# BindCraft Filter - 快速开始
+# TYSScopeHunter - 快速开始
 
 ## 🚀 最优命令（6小时完成）⚡⚡⚡
 

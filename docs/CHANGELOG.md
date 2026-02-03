@@ -57,6 +57,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-[1.1.0]: https://github.com/yeyusu/BindCraft_filter/releases/tag/v1.1.0
-[1.0.0]: https://github.com/yeyusu/BindCraft_filter/releases/tag/v1.0.0
+[1.1.0]: https://github.com/yeyusu/TYSScopeHunter/releases/tag/v1.1.0
+[1.0.0]: https://github.com/yeyusu/TYSScopeHunter/releases/tag/v1.0.0
 

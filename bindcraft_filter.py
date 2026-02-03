@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BindCraft Filter Script for Pre-generated Binder Structures
+TYSScopeHunter - Binder Filter Script for Pre-generated Binder Structures
 Adapted to filter existing binder designs with CIF format and non-standard amino acid TYS
 """
 
@@ -915,7 +915,7 @@ def find_bindcraft_tools():
 
 
 def main():
-    parser = argparse.ArgumentParser(description='BindCraft Filter for Pre-generated Binders')
+    parser = argparse.ArgumentParser(description='TYSScopeHunter - Binder Filter for Pre-generated Binders')
     parser.add_argument('--input_dir', '-i', type=str, default='.',
                        help='Directory containing binder folders (default: current directory)')
     parser.add_argument('--output', '-o', type=str, default='bindcraft_filter_results.csv',

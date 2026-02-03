@@ -1,4 +1,4 @@
-# BindCraft Filter - 过滤标准速查表
+# TYSScopeHunter - 过滤标准速查表
 
 ## 快速命令
 

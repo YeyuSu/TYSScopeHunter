@@ -1,5 +1,5 @@
 """
-Shared utility functions for BindCraft filter tools
+Shared utility functions for TYSScopeHunter
 """
 
 from .residue_environment import check_residue_positive_charge_environment
