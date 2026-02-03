@@ -1,0 +1,233 @@
+{
+    "MPNN_score": {
+        "threshold": null,
+        "higher": false
+    },
+    "MPNN_seq_recovery": {
+        "threshold": null,
+        "higher": false
+    },
+    "Average_pLDDT": {
+        "threshold": 0.8,
+        "higher": true
+    },
+    "Average_pTM": {
+        "threshold": 0.55,
+        "higher": true
+    },
+    "Average_i_pTM": {
+        "threshold": 0.5,
+        "higher": true
+    },
+    "Average_pAE": {
+        "threshold": null,
+        "higher": false
+    },
+    "Average_i_pAE": {
+        "threshold": 0.35,
+        "higher": false
+    },
+    "Average_i_pLDDT": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_ss_pLDDT": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_Unrelaxed_Clashes": {
+        "threshold": null,
+        "higher": false
+    },
+    "Average_Relaxed_Clashes": {
+        "threshold": null,
+        "higher": false
+    },
+    "Average_Binder_Energy_Score": {
+        "threshold": 0,
+        "higher": false
+    },
+    "Average_Surface_Hydrophobicity": {
+        "threshold": 0.35,
+        "higher": false
+    },
+    "Average_ShapeComplementarity": {
+        "threshold": 0.6,
+        "higher": true
+    },
+    "Average_PackStat": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_dG": {
+        "threshold": 0,
+        "higher": false
+    },
+    "Average_dSASA": {
+        "threshold": 1,
+        "higher": true
+    },
+    "Average_dG/dSASA": {
+        "threshold": null,
+        "higher": false
+    },
+    "Average_Interface_SASA_%": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_Interface_Hydrophobicity": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_n_InterfaceResidues": {
+        "threshold": 7,
+        "higher": true
+    },
+    "Average_n_InterfaceHbonds": {
+        "threshold": 3,
+        "higher": true
+    },
+    "Average_InterfaceHbondsPercentage": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_n_InterfaceUnsatHbonds": {
+        "threshold": 4,
+        "higher": false
+    },
+    "Average_InterfaceUnsatHbondsPercentage": {
+        "threshold": null,
+        "higher": false
+    },
+    "Average_Interface_Helix%": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_Interface_BetaSheet%": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_Interface_Loop%": {
+        "threshold": null,
+        "higher": false
+    },
+    "Average_Binder_Helix%": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_Binder_BetaSheet%": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_Binder_Loop%": {
+        "threshold": 90,
+        "higher": false
+    },
+    "Average_InterfaceAAs": {
+        "A": {
+            "threshold": null,
+            "higher": false
+        },
+        "C": {
+            "threshold": null,
+            "higher": false
+        },
+        "D": {
+            "threshold": null,
+            "higher": false
+        },
+        "E": {
+            "threshold": null,
+            "higher": false
+        },
+        "F": {
+            "threshold": null,
+            "higher": false
+        },
+        "G": {
+            "threshold": null,
+            "higher": false
+        },
+        "H": {
+            "threshold": null,
+            "higher": false
+        },
+        "I": {
+            "threshold": null,
+            "higher": false
+        },
+        "K": {
+            "threshold": 3,
+            "higher": false
+        },
+        "L": {
+            "threshold": null,
+            "higher": false
+        },
+        "M": {
+            "threshold": 3,
+            "higher": false
+        },
+        "N": {
+            "threshold": null,
+            "higher": false
+        },
+        "P": {
+            "threshold": null,
+            "higher": false
+        },
+        "Q": {
+            "threshold": null,
+            "higher": false
+        },
+        "R": {
+            "threshold": null,
+            "higher": false
+        },
+        "S": {
+            "threshold": null,
+            "higher": false
+        },
+        "T": {
+            "threshold": null,
+            "higher": false
+        },
+        "V": {
+            "threshold": null,
+            "higher": false
+        },
+        "W": {
+            "threshold": null,
+            "higher": false
+        },
+        "Y": {
+            "threshold": null,
+            "higher": false
+        }
+    },
+    "Average_Hotspot_RMSD": {
+        "threshold": 6,
+        "higher": false
+    },
+    "Average_Target_RMSD": {
+        "threshold": null,
+        "higher": false
+    },
+    "Average_Binder_pLDDT": {
+        "threshold": 0.8,
+        "higher": true
+    },
+    "Average_Binder_pTM": {
+        "threshold": null,
+        "higher": true
+    },
+    "Average_Binder_pAE": {
+        "threshold": null,
+        "higher": false
+    },
+    "Average_Binder_RMSD": {
+        "threshold": 3.5,
+        "higher": false
+    }
+}
+
